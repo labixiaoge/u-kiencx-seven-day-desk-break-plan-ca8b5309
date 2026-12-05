@@ -27,6 +27,12 @@
 //    actually wears out — neck, shoulders, wrists, upper back, chest,
 //    hips — then a full-body review day, instead of repeating one stretch
 //    seven times.
+//
+// Note: the shared closer is deliberately identical every day — the
+// eye rest (look 20 feet away for 20 seconds) plus 4 slow breaths is
+// the recovery anchor, so the one new stretch per day is the only
+// thing the reader has to learn; D7 then reuses the two favourites
+// instead of introducing a seventh new move.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
